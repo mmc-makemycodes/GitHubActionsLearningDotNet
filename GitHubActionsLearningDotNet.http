@@ -1,0 +1,6 @@
+@GitHubActionsLearningDotNet_HostAddress = http://localhost:5139
+
+GET {{GitHubActionsLearningDotNet_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
