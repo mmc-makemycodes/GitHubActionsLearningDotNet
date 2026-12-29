@@ -13,6 +13,6 @@ public class CalculatorTests
         int result = a + b;
 
         // Assert
-        Assert.Equal(30, result);
+        Assert.Equal(50, result);
     }
 }
