@@ -24,15 +24,15 @@ jobs:
 
       # Step 3: Restore API packages
       - name: Restore API Packages
-        run: dotnet restore GitHubActionsLearning.csproj
+        run: dotnet restore GitHubActionsLearningDotNet.csproj
 
       # Step 4: Build API
       - name: Build API
-        run: dotnet build GitHubActionsLearning.csproj --configuration Release --no-restore
+        run: dotnet build GitHubActionsLearningDotNet.csproj --configuration Release --no-restore
 
       # Step 5: Restore Test Packages
       - name: Restore Test Packages
-        run: dotnet restore tests/EmployeeAPI.Tests/EmployeeAPI.Tests.csproj
+        run: dotnet restore tests/tests/EmployeeAPI.Tests/EmployeeAPI.Tests.csproj
 
       # Step 6: Run Unit Tests
       - name: Run Unit Tests
