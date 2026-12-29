@@ -16,16 +16,24 @@ jobs:
       - name: Checkout Source Code
         uses: actions/checkout@v4
 
-      # Step 2: Install .NET 10 SDK
+      # Step 2: Install .NET 10
       - name: Setup .NET 10
         uses: actions/setup-dotnet@v4
         with:
           dotnet-version: '10.0.x'
 
-      # Step 3: Restore NuGet packages
-      - name: Restore NuGet Packages
-        run: dotnet restore
+      # Step 3: Restore API packages
+      - name: Restore API Packages
+        run: dotnet restore GitHubActionsLearning.csproj
 
-      # Step 4: Build application
-      - name: Build Application
-        run: dotnet build --configuration Release --no-restore
+      # Step 4: Build API
+      - name: Build API
+        run: dotnet build GitHubActionsLearning.csproj --configuration Release --no-restore
+
+      # Step 5: Restore Test Packages
+      - name: Restore Test Packages
+        run: dotnet restore tests/tests/EmployeeAPI.Tests/EmployeeAPI.Tests.csproj
+
+      # Step 6: Run Unit Tests
+      - name: Run Unit Tests
+        run: dotnet test tests/tests/EmployeeAPI.Tests/EmployeeAPI.Tests.csproj --configuration Release --no-restore
