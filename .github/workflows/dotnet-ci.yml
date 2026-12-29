@@ -65,4 +65,4 @@ jobs:
           dotnet-version: '10.0.x'
 
       - name: Publish Application
-        run: dotnet publish GitHubActionsLearning.csproj --configuration Release -o ./publish
+        run: dotnet publish GitHubActionsLearningDotNet.csproj --configuration Release -o ./publish
