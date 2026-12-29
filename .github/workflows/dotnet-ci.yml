@@ -32,7 +32,7 @@ jobs:
 
       # Step 5: Restore Test Packages
       - name: Restore Test Packages
-        run: dotnet restore tests/tests/EmployeeAPI.Tests/EmployeeAPI.Tests.csproj
+        run: dotnet restore tests/EmployeeAPI.Tests/EmployeeAPI.Tests.csproj
 
       # Step 6: Run Unit Tests
       - name: Run Unit Tests
