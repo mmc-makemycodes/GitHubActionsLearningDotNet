@@ -3,7 +3,7 @@ name: .NET 10 CI Pipeline
 on:
   push:
     branches:
-      - main
+      - Dev
 
   workflow_dispatch:
 
@@ -23,7 +23,7 @@ jobs:
           dotnet-version: '10.0.x'
 
       - name: Restore Packages
-        run: dotnet restore GitHubActionsLearningDotNetDotNet.csproj
+        run: dotnet restore GitHubActionsLearningDotNet.csproj
 
       - name: Build API
         run: dotnet build GitHubActionsLearningDotNet.csproj --configuration Release --no-restore
