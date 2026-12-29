@@ -11,7 +11,7 @@ if (app.Environment.IsDevelopment())
 {
     app.MapOpenApi();
 }
-
+app.xyzgsfd();
 app.UseHttpsRedirection();
 
 var summaries = new[]
